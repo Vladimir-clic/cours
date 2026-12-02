@@ -20,4 +20,30 @@ Linux est uniquement le noyau d'un système d'exploitation, tandis que GNU est u
 |---|---|
 |Kernel et par simplicité l'OS|ensemble des logiciels de l'OS|
 
-Linux c'est la somme entre GNU et Linux
+Linux c'est la somme entre GNU et Linux (GNU/Linux)
+
+## Qu'est ce que le Kernel Linux ?
+
+Le Kernel ou noyau est le cœur du système, c'est lui qui s'occupe de fournir aux logiciels une interface de programmation pour utiliser le matériel. Le noyau porte ce nom, car à l'instar d'une graine dans sa coque, il existe au sein du système d'exploitation et contrôle toutes les fonctions principales du matériel, qu'il s'agisse d'un téléphone, d'un ordinateur portable, d'un serveur ou de tout autre type d'ordinateur. Le noyau Linux est un logiciel partiellement libre développé essentiellement en langage C par des milliers de bénévoles et salariés collaborant sur Internet.
+
+Ses caractéristiques principales sont d'être multitâche et multi-utilisateur. Il respecte les normes POSIX ce qui en fait un digne héritier des systèmes UNIX.
+
+Fonctions du noyau Linux
+Le noyau Linux remplit quatre fonctions :
+
+* **Gestionnaire de la mémoire** : suivi des contenus stockés, de leur emplacement et de l'espace mémoire utilisé
+* **Gestionnaire des processus** : identification des processus susceptibles de solliciter le processeur, à quel moment et pour quelle durée
+* **Pilote des périphériques** : médiateur/interprète entre le matériel et les processus
+* **Gestionnaire des appels système et de la sécurité** : réception des demandes de service envoyées par les processus
+S'il est mis en œuvre correctement, le noyau demeure invisible pour l'utilisateur et fonctionne de manière autonome dans ce qu'on appelle l'espace noyau. Il y alloue la mémoire et garde une trace de l'emplacement de stockage de chaque élément. Ce que l'utilisateur voit, notamment les navigateurs web et les fichiers, correspond à l'espace utilisateur. Ces applications interagissent avec le noyau par l'intermédiaire de l'interface des appels système.
+
+Le principe est le suivant : le noyau est comparable à l'assistant personnel dévoué d'un grand dirigeant (le matériel). L'assistant est chargé de transmettre les messages et les demandes (les processus) émanant des salariés et du public (les utilisateurs) au dirigeant, de garder une trace des éléments enregistrés et de leur emplacement (la mémoire) ainsi que d'identifier les personnes autorisées à rencontrer le dirigeant, à quel moment et pour quelle durée.
+
+## Qu'est ce que les normes POSIX ?
+
+POSIX spécifie, dans dix-sept documents[3] différents, les interfaces utilisateurs et les interfaces logicielles, la ligne de commande standard et l'interface de script qu'est le Bourne shell[4]. Les autres commandes, services et utilitaires comprennent awk, echo, ed, et des centaines d'autres. Les services d'entrées/sorties de base (fichiers, terminaux, réseau) doivent être présents ; le système doit supporter certains attributs spécifiques pour les fichiers. POSIX définit aussi une interface de programmation standard, et celle-ci est prise en charge par la plupart des systèmes d'exploitation récents.
+
+## Qu'est ce qu'Unix ?
+
+**UNIX** est une famille de systèmes d'exploitation ouverts, multitâches et multi-utilisateurs. Unix est dérivé de l'Unix d'origine créé par AT&T, le développement de ce dernier ayant commencé dans les années 1970 au centre de recherche de Bell Labs mené par Kenneth Thompson. Il est composé d'un noyau (qui assure la gestion de la mémoire, des entrées et sorties de bas niveau, l'enchaînement des tâches), d'un interpréteur ou superviseur (le shell), et de nombreux petits utilitaires, accomplissant chacun une action spécifique, commutables entre eux (mécanisme de « redirection ») et appelés depuis la ligne de commande.
+Linux ne contient aucun code provenant de UNIX, il en est juste inspiré, et complètement réécrit.
