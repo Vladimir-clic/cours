@@ -15,3 +15,7 @@ Depuis les années 2000, le noyau Linux est aussi très largement utilisé sans 
 
 GNU (Gnu is Not Unix)
 Linux est uniquement le noyau d'un système d'exploitation, tandis que GNU est un ensemble de logiciels, d'outils et de bibliothèques qui forment la majeure partie du système autour de ce noyau. Ensemble, ils constituent un système d'exploitation complet appelé GNU/Linux. 
+
+|Linux|GNU|
+|---|---|
+|Kernel et par simplicité l'OS|ensemble des logiciels de l'OS|
