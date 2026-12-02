@@ -19,3 +19,5 @@ Linux est uniquement le noyau d'un système d'exploitation, tandis que GNU est u
 |Linux|GNU|
 |---|---|
 |Kernel et par simplicité l'OS|ensemble des logiciels de l'OS|
+
+Linux c'est la somme entre GNU et Linux
